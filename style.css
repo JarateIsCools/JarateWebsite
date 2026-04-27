@@ -1,3 +1,31 @@
+@media (prefers-color-scheme: light) {
+    body {
+        background-color: white;
+        color: black;
+    }
+    .container div {
+        background-color: #f1f1f1;
+        color: black;
+    }
+    .navbar ul{
+        background-color: #444;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: rgb(55, 55, 55);
+        color: white;
+    }
+    .container div {
+        background-color: rgb(82, 82, 82);
+        color: white;
+    }
+    .navbar ul{
+        background-color: #565656;
+    }
+}
+
 body{
     margin: 0px;
 }
@@ -9,7 +37,6 @@ body{
     padding: 5px;
 }
 .container div {
-    background-color: #f1f1f1;
     border: 1px solid black;
     padding: 10px;
     font-size: 20px;
@@ -36,7 +63,6 @@ body{
 
 .navbar ul{
     list-style-type: none;
-    background-color: #444;
     padding: 0px;
     margin: 0px;
     overflow: hidden;

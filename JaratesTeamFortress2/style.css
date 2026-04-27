@@ -3,6 +3,26 @@
     src: url(Fonts/TF2secondary.ttf);
 }
 
+@media (prefers-color-scheme: light) {
+    body {
+        background-color: white;
+        color: black;
+    }
+    .navbar ul{
+        background-color: #444;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: rgb(55, 55, 55);
+        color: white;
+    }
+    .navbar ul{
+        background-color: #565656;
+    }
+}
+
 body {
     font-family: 'TF2Secondary', 'Times New Roman', Times, serif ;
     text-align: center;
